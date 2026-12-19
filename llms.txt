@@ -1,0 +1,22 @@
+# Код 03. Открытая библиотека СМП
+
+> Практические памятки и короткие ответы о карте вызова, поиске по МКБ, офлайн-версии, формуляре и шкалах. Для фельдшеров и врачей скорой помощи. Материалы по работе с приложением для специалистов. Сайт не принимает вызовы скорой помощи.
+
+## Открытые страницы
+
+- [Открытая библиотека СМП](https://kod03-ru.github.io/open-library/)
+- [Как мы готовим материалы](https://kod03-ru.github.io/open-library/editorial/)
+- [Как скопировать из карты вызова СМП только жалобы?](https://kod03-ru.github.io/open-library/answers/karta-vyzova/)
+- [Будет ли справочник СМП работать без интернета?](https://kod03-ru.github.io/open-library/answers/offline/)
+- [Почему поиск по коду МКБ показывает несколько карточек?](https://kod03-ru.github.io/open-library/answers/mkb/)
+- [Почему «Моя укладка» пуста, хотя препарат есть в формуляре?](https://kod03-ru.github.io/open-library/answers/ukladka/)
+- [Почему в шкале Глазго видны ответы, но нет суммы баллов?](https://kod03-ru.github.io/open-library/answers/shkaly/)
+- [Работа с картой вызова СМП. Пример переноса жалоб и анамнеза](https://kod03-ru.github.io/open-library/guides/karta-vyzova/)
+- [Проверка офлайн-доступа к справочнику СМП перед сменой](https://kod03-ru.github.io/open-library/guides/offline/)
+- [Как найти карточку по коду МКБ и перепроверить её по названию](https://kod03-ru.github.io/open-library/guides/mkb/)
+- [Как сверить отметки «Моей укладки» перед сменой](https://kod03-ru.github.io/open-library/guides/ukladka/)
+- [Как начать новый расчёт по шкале Глазго в «Коде 03»](https://kod03-ru.github.io/open-library/guides/shkaly/)
+
+## См. также
+
+- [Справочник «Код 03»](https://kod-03.ru/)
