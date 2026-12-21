@@ -26,3 +26,29 @@
 ## См. также
 
 - [Справочник «Код 03»](https://kod-03.ru/)
+
+## Текстовые версии
+
+- [Каталог HTML и Markdown](https://kod-03.ru/knowledge/index.md)
+- [Полный текст](https://kod03-ru.github.io/open-library/llms-full.txt)
+
+## Страницы
+
+- [Открытая библиотека СМП](https://kod03-ru.github.io/open-library/) · [Markdown](https://kod03-ru.github.io/open-library/index.md)
+- [Как мы готовим материалы](https://kod03-ru.github.io/open-library/editorial/) · [Markdown](https://kod03-ru.github.io/open-library/editorial/index.md)
+- [Как скопировать из карты вызова СМП только жалобы?](https://kod03-ru.github.io/open-library/answers/karta-vyzova/) · [Markdown](https://kod03-ru.github.io/open-library/answers/karta-vyzova/index.md)
+- [Будет ли справочник СМП работать без интернета?](https://kod03-ru.github.io/open-library/answers/offline/) · [Markdown](https://kod03-ru.github.io/open-library/answers/offline/index.md)
+- [Почему поиск по коду МКБ показывает несколько карточек?](https://kod03-ru.github.io/open-library/answers/mkb/) · [Markdown](https://kod03-ru.github.io/open-library/answers/mkb/index.md)
+- [Почему «Моя укладка» пуста, хотя препарат есть в формуляре?](https://kod03-ru.github.io/open-library/answers/ukladka/) · [Markdown](https://kod03-ru.github.io/open-library/answers/ukladka/index.md)
+- [Почему в шкале Глазго видны ответы, но нет суммы баллов?](https://kod03-ru.github.io/open-library/answers/shkaly/) · [Markdown](https://kod03-ru.github.io/open-library/answers/shkaly/index.md)
+- [Почему в карте вызова нет кнопки «Сохранить в избранное»?](https://kod03-ru.github.io/open-library/answers/shablony/) · [Markdown](https://kod03-ru.github.io/open-library/answers/shablony/index.md)
+- [Почему при вставке из карты вызова повторился прошлый текст?](https://kod03-ru.github.io/open-library/answers/proverka-vstavki/) · [Markdown](https://kod03-ru.github.io/open-library/answers/proverka-vstavki/index.md)
+- [Нужно ли скачивать справочник СМП на телефон?](https://kod03-ru.github.io/open-library/answers/ustanovka/) · [Markdown](https://kod03-ru.github.io/open-library/answers/ustanovka/index.md)
+- [Работа с картой вызова СМП. Пример переноса жалоб и анамнеза](https://kod03-ru.github.io/open-library/guides/karta-vyzova/) · [Markdown](https://kod03-ru.github.io/open-library/guides/karta-vyzova/index.md)
+- [Проверка офлайн-доступа к справочнику СМП перед сменой](https://kod03-ru.github.io/open-library/guides/offline/) · [Markdown](https://kod03-ru.github.io/open-library/guides/offline/index.md)
+- [Как найти карточку по коду МКБ и перепроверить её по названию](https://kod03-ru.github.io/open-library/guides/mkb/) · [Markdown](https://kod03-ru.github.io/open-library/guides/mkb/index.md)
+- [Как сверить отметки «Моей укладки» перед сменой](https://kod03-ru.github.io/open-library/guides/ukladka/) · [Markdown](https://kod03-ru.github.io/open-library/guides/ukladka/index.md)
+- [Как начать новый расчёт по шкале Глазго в «Коде 03»](https://kod03-ru.github.io/open-library/guides/shkaly/) · [Markdown](https://kod03-ru.github.io/open-library/guides/shkaly/index.md)
+- [Два шаблона карты вызова с разными заготовками анамнеза](https://kod03-ru.github.io/open-library/guides/shablony/) · [Markdown](https://kod03-ru.github.io/open-library/guides/shablony/index.md)
+- [Как проверить буфер обмена на планшете бригады СМП](https://kod03-ru.github.io/open-library/guides/proverka-vstavki/) · [Markdown](https://kod03-ru.github.io/open-library/guides/proverka-vstavki/index.md)
+- [Как настроить запуск справочника СМП с главного экрана](https://kod03-ru.github.io/open-library/guides/ustanovka/) · [Markdown](https://kod03-ru.github.io/open-library/guides/ustanovka/index.md)
